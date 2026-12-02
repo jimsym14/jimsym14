@@ -2,14 +2,14 @@
 
 ## About
 
-I'm a Computer Science student at the University of Piraeus, My coursework is done and I've just submitted my thesis on small language models and RAG.
+I'm in my last year of Computer Science at the University of Piraeus. I've finished my courses and just submitted my thesis on small language models and RAG.
 
-I like making things, and I like seeing them through: the model or API underneath, and the screen someone actually uses on top. I care about the details most people only notice when they're missing, like clear wording, sensible defaults, a layout that doesn't make you think, and an app that still behaves when something goes wrong. Design, UX and usability matter to me as much as whether the code works.
+Most of what I build is AI or apps, and I usually end up doing both the backend and the interface. I care a lot about how things feel to use, not just whether they work.
 
 ## Projects
 
-**[RAGscope](https://github.com/jimsym14/RAGscope)**: my B.Sc. thesis, and the app that came out of it.
-Compares 5 small language models (3B to 9B) and 4 RAG setups on Apple 10-K filings, all running locally with Ollama, scored with Ragas, 2 LLM judges and an adversarial refusal test. The chat shows every answer's sources as quotes, along with a trace of how they were found.
+**[RAGscope](https://github.com/jimsym14/RAGscope)**: my thesis.
+I tested 5 small models (3B to 9B) running locally with Ollama on Apple's 10-K filings, with 4 retrieval setups, and scored the answers with Ragas and 2 LLM judges. I kept working on the chat afterwards, so each answer now shows the passages it used and how it found them.
 `Python` `Ollama` `ChromaDB` `Ragas` `Streamlit`
 
 **[Jigsaw solver](https://github.com/jimsym14/jigsaw-puzzle-solver-2026)**: computer vision.
