@@ -1,4 +1,9 @@
-<p align="center"><img src="banner.svg" alt="Dimitris Symeonidis, CS student, AI/ML + full-stack"/></p>
+<a href="https://dimitris-symeonidis.pages.dev/">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="banner-still.png">
+    <img src="banner.gif" alt="Dimitris Symeonidis — portfolio">
+  </picture>
+</a>
 
 [Portfolio](https://dimitris-symeonidis.pages.dev/) · [CV](https://dimitris-symeonidis.pages.dev/#/f/cv-dimitris) · [LinkedIn](https://www.linkedin.com/in/jimsym/)
 
