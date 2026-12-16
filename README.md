@@ -1,30 +1,32 @@
 <p align="center"><img src="banner.svg" alt="Dimitris Symeonidis, CS student, AI/ML + full-stack"/></p>
 
+[Portfolio](https://dimitris-symeonidis.pages.dev/) · [CV](https://dimitris-symeonidis.pages.dev/#/f/cv-dimitris) · [LinkedIn](https://www.linkedin.com/in/jimsym/)
+
 ## About
 
-I'm in my last year of Computer Science at the University of Piraeus. I've finished my courses and just submitted my thesis on small language models and RAG.
+I'm a final-year Computer Science student at the University of Piraeus. My coursework is complete and I've submitted my thesis. I work on applied AI and software, from evaluating models to building apps.
 
-Most of what I build is AI or apps, and I usually end up doing both the backend and the interface. I care a lot about how things feel to use, not just whether they work.
+## Selected projects
 
-## Projects
-
-**[RAGscope](https://github.com/jimsym14/RAGscope)**: my thesis.
-I tested 5 small models (3B to 9B) running locally with Ollama on Apple's 10-K filings, with 4 retrieval setups, and scored the answers with Ragas and 2 LLM judges. I kept working on the chat afterwards, so each answer now shows the passages it used and how it found them.
+**[RAGscope](https://github.com/jimsym14/RAGscope)** · B.Sc. thesis  
+I compared five local language models on 103 questions about Apple's 2016–2025 10-K filings. Alongside the evaluation, I built a configurable RAG testbed for inspecting retrieved passages and an interactive dashboard for comparing benchmark results.  
 `Python` `Ollama` `ChromaDB` `Ragas` `Streamlit`
 
-**[Jigsaw solver](https://github.com/jimsym14/jigsaw-puzzle-solver-2026)**: computer vision.
-Rebuilds an image from shuffled and rotated tiles. It gets placement and rotation fully right on 6 of 7 test images.
-`Python` `OpenCV` `PyTorch`
+**Trippy** · [iOS itinerary planner on my portfolio](https://dimitris-symeonidis.pages.dev/)  
+Save places from travel videos, organize them by trip, build multi-stop itineraries, and keep a checklist of where you've been.  
+`SwiftUI` `Python` `FastAPI` `PostgreSQL`
 
-**[WordMates](https://github.com/jimsym14/WordMates)**: university team project.
-A real-time multiplayer word game with co-op and versus lobbies, invite links, friends and chat.
+**[WordMates](https://github.com/jimsym14/WordMates)** · Solo project · [Play](https://wordmates.vercel.app/)  
+A real-time multiplayer word-game collection with co-op and versus play.  
 `Next.js` `TypeScript` `Firebase`
 
-**[Lab Team Portal](https://github.com/jimsym14/lab-teams-assignment-yplo)**: a Rails portal for student lab teams plus a Todo REST API with RSpec tests and OpenAPI docs.
-`Ruby on Rails`
+**[Jigsaw solver](https://github.com/jimsym14/jigsaw-puzzle-solver-2026)** · Computer vision coursework  
+Reconstructs images from shuffled, rotated tiles. It got placement and rotation right on 6 of 7 test images.  
+`Python` `OpenCV` `PyTorch`
 
-**[UnipiCityVibe](https://github.com/jimsym14/UnipiCityVibe)**: an Android app for campus events, with bookings, voice commands and nearby-event alerts.
-`Java` `Firebase`
+**[Lab Team Portal](https://github.com/jimsym14/lab-teams-assignment-yplo)** · Rails portal for student lab teams and a Todo REST API with RSpec tests and OpenAPI docs.
+
+**[UnipiCityVibe](https://github.com/jimsym14/UnipiCityVibe)** · Android app for campus events, with bookings, voice commands, and nearby-event alerts.
 
 ## Skills
 
