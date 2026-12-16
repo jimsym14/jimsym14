@@ -11,6 +11,12 @@
 
 I'm a final-year Computer Science student at the University of Piraeus. My coursework is complete and I've submitted my thesis. I work on applied AI and software, from evaluating models to building apps.
 
+- **Based in:** Athens, Greece
+- **Focus:** Applied AI, machine learning, and full-stack development
+- **Thesis:** Compared local language models and retrieval methods on Apple’s 10-K filings
+- **Open to:** Internships in applied AI and software engineering
+- **Languages:** Greek and Bulgarian (native), English (C2, ECPE)
+
 ## Selected projects
 
 **[RAGscope](https://github.com/jimsym14/RAGscope)** · B.Sc. thesis  
