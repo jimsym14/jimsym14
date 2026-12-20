@@ -20,7 +20,7 @@ I'm a final-year Computer Science student at the University of Piraeus. My cours
 ## Selected projects
 
 **[RAGscope](https://github.com/jimsym14/RAGscope)** · B.Sc. thesis  
-I compared five local language models on 103 questions about Apple's 2016–2025 10-K filings. Alongside the evaluation, I built a configurable RAG testbed for inspecting retrieved passages and an interactive dashboard for comparing benchmark results.  
+I compared five local language models on 103 questions about Apple's 2016–2025 10-K filings. I ran the comparative evaluation and built the testbed with AI coding tools to inspect retrieval and compare results. I defined the comparisons, inspected retrieval failures, and interpreted the results.  
 `Python` `Ollama` `ChromaDB` `Ragas` `Streamlit`
 
 **Trippy** · [iOS itinerary planner on my portfolio](https://dimitris-symeonidis.pages.dev/)  
